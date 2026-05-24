@@ -1,0 +1,5 @@
+{
+  "name": "AI Document Scanner",
+  "description": "Scan and verify passports and residency permits using AI.",
+  "requestFramePermissions": ["camera"]
+}
